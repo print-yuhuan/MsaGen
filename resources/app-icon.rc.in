@@ -1,0 +1,28 @@
+#pragma code_page(65001)
+// Explorer and per-monitor window icons use group 1. GLFW loads the named group.
+// Icon SHA-256: @MSA_ICON_SHA256@
+1 ICON "@MSA_APP_ICON_FILE@"
+GLFW_ICON ICON "@MSA_APP_ICON_FILE@"
+
+1 VERSIONINFO
+FILEVERSION @PROJECT_VERSION_MAJOR@,@PROJECT_VERSION_MINOR@,0,0
+PRODUCTVERSION @PROJECT_VERSION_MAJOR@,@PROJECT_VERSION_MINOR@,0,0
+FILEOS 0x40004L
+FILETYPE 0x1L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "080404B0"
+        BEGIN
+            VALUE "FileDescription", "MsaGen\0"
+            VALUE "FileVersion", "@MSA_VERSION@\0"
+            VALUE "ProductName", "MsaGen\0"
+            VALUE "ProductVersion", "@MSA_VERSION@\0"
+            VALUE "CompanyName", "欤歡\0"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x0804, 1200
+    END
+END

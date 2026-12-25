@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.ico binary
+*.otf binary
+*.png binary
+third_party/** -text whitespace=cr-at-eol linguist-vendored
+third_party/EUI-NEO/CMakeLists.txt text eol=lf
+resources/fonts/** -text linguist-vendored

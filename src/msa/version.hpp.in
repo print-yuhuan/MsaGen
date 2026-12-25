@@ -1,0 +1,6 @@
+#pragma once
+
+namespace msa {
+inline constexpr char version[] = "@MSA_VERSION@";
+inline constexpr char window_title[] = "@PROJECT_NAME@ · @MSA_VERSION@";
+} // namespace msa
